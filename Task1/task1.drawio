@@ -1,0 +1,611 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Страница — 1" id="4x-OUdaN3Lobb_1W_K61">
+    <mxGraphModel dx="6407" dy="2477" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-1" value="Actor" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-1600" y="240" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-2" value="Read Model" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-1600" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-3" value="Event" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-1600" y="320" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-4" value="Policy" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E4AEFF;strokeColor=#E4AEFF;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-1600" y="400" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-5" value="System" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#F2D5ED,#392F3F);strokeColor=#F2D5ED;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-1600" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-6" value="Клиент" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1363" y="320" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-7" target="Z4mJSm-BUQDqYoO1iYdG-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-7" value="Пришел для открытия депозита&lt;div&gt;без звонка&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1283" y="320" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-11" value="Клиент" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1363" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-12" target="Z4mJSm-BUQDqYoO1iYdG-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-12" value="Позвонил в кол-центр" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1283" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-14" value="Сотрудник кол-центра" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1083" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-15" target="Z4mJSm-BUQDqYoO1iYdG-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-15" value="Заведено обращение" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1003" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-16" value="Сотрудник бэк-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-603" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-17" target="Z4mJSm-BUQDqYoO1iYdG-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-17" value="Направлено обращение в отдел кредитования" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-523" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-18" value="АБС" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#F2D5ED,#392F3F);strokeColor=#F2D5ED;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-43.5" y="720" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-67" target="Z4mJSm-BUQDqYoO1iYdG-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-19" value="Отправлено смс с указанной ставкой" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="37.5" y="720" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-20" target="Z4mJSm-BUQDqYoO1iYdG-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-20" value="Отправлено письмо сотруднику бэк-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1083" y="320" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-23" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); white-space-collapse: preserve-breaks;&quot;&gt;Ставки рефин-ния ЦБ&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-403" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-25" value="Сотрудник фронт-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1163" y="320" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-26" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); white-space-collapse: preserve-breaks;&quot;&gt;Обращение&lt;/span&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1163" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-28" value="АБС" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#F2D5ED,#392F3F);strokeColor=#F2D5ED;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-883" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-29" target="Z4mJSm-BUQDqYoO1iYdG-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-29" value="Создана заявка из кол-центра" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-803" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-32" value="Сотрудник бэк-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-323" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-33" target="Z4mJSm-BUQDqYoO1iYdG-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-33" target="Z4mJSm-BUQDqYoO1iYdG-62">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-143" y="640" />
+              <mxPoint x="-143" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-33" value="Заявка обработана" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-243" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-36" value="Если денег много на счетах" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E4AEFF;strokeColor=#E4AEFF;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-683" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-37" value="Сотрудник отдела кредитования" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-323" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-38" target="Z4mJSm-BUQDqYoO1iYdG-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-38" value="Рассчитаны данные по клиенту" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-243" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-39" value="Сотрудник бэк-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-123" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-40" value="Дополнены данные заявки" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-43" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-41" target="Z4mJSm-BUQDqYoO1iYdG-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-41" value="Заявка отправлена" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="38" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-43" value="Сотрудник фронт-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="277" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-44" value="Создан депозит" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="637" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-45" target="Z4mJSm-BUQDqYoO1iYdG-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-45" value="Отданы документы клиенту" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="717" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-46" value="Клиент" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="917" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-47" value="Документы подписаны" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="997" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-48" value="Иначе" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E4AEFF;strokeColor=#E4AEFF;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-683" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-49" value="Сотрудник бэк-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-523" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-50" target="Z4mJSm-BUQDqYoO1iYdG-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-50" value="Указана ставка" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-443" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-53" value="&lt;div style=&quot;&quot;&gt;&lt;font color=&quot;rgba(0, 0, 0, 0.85)&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve-breaks;&quot;&gt;Депозитные ставки&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-603" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-57" value="Сотрудник бэк-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-883" y="320" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-58" target="Z4mJSm-BUQDqYoO1iYdG-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-58" value="Обработано письмо" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-803" y="320" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-59" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); white-space-collapse: preserve-breaks;&quot;&gt;Письмо с данными клиента&lt;/span&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-963" y="320" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-58" target="Z4mJSm-BUQDqYoO1iYdG-48">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-663" y="450" as="sourcePoint" />
+            <mxPoint x="-623" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-62" value="Если было обращение из кол-центра" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E4AEFF;strokeColor=#E4AEFF;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-123.5" y="720" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-63" value="Если было письмо от фронт-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E4AEFF;strokeColor=#E4AEFF;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-123" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-65" value="Сотрудник бэк-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-43" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-67" value="Заявка отправлена" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="38" y="600" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-69" value="&lt;div style=&quot;&quot;&gt;&lt;font color=&quot;rgba(0, 0, 0, 0.85)&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve-breaks;&quot;&gt;Заявка со ставкой&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="197" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-72" value="&lt;div style=&quot;&quot;&gt;&lt;font color=&quot;rgba(0, 0, 0, 0.85)&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve-breaks;&quot;&gt;Договор&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="837" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-74" value="Клиент" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1363" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-75" target="Z4mJSm-BUQDqYoO1iYdG-77">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-75" value="Пришел для открытия депозита&lt;div&gt;после звонка&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1283" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-76" target="Z4mJSm-BUQDqYoO1iYdG-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-76" value="Найдена заявка клиента" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1083" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-77" value="Сотрудник фронт-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1163" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-79" target="Z4mJSm-BUQDqYoO1iYdG-80">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-79" value="Передана информация клиенту" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="357" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-80" value="Если клиент согласен" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E4AEFF;strokeColor=#E4AEFF;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="477" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-81" value="Сотрудник фронт-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="557" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-84" value="Процесс открытия депозита" style="text;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;spacing=0;fontStyle=1;fontSize=24;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1351" y="40" width="340" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-86" value="Процесс открытия кредита" style="text;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;spacing=0;fontStyle=1;fontSize=24;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1361" y="799" width="340" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-87" value="Клиент" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1361" y="919" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-88" target="Z4mJSm-BUQDqYoO1iYdG-95">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-88" value="Пришел для открытия кредита" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1281" y="919" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-91" target="Z4mJSm-BUQDqYoO1iYdG-93">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-91" target="Z4mJSm-BUQDqYoO1iYdG-99">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-91" value="Оформлена заявка" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1001" y="919" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-92" value="Сотрудник фронт-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1081" y="919" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-93" value="АБС" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#F2D5ED,#392F3F);strokeColor=#F2D5ED;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-881" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-94" target="Z4mJSm-BUQDqYoO1iYdG-103">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-94" value="Заявка передана в Кредитный конвейер" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-801" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-95" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); white-space-collapse: preserve-breaks;&quot;&gt;Обращение&lt;/span&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-1161" y="919" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-98" value="Клиент уведомлен об ожидании решения" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-801" y="919" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-99" value="Сотрудник фронт-офиса" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-881" y="919" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-102" value="Сотрудник отдела кредитования" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-601" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-103" value="&lt;div style=&quot;&quot;&gt;&lt;font color=&quot;rgba(0, 0, 0, 0.85)&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve-breaks;&quot;&gt;Заявка&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-681" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-105" target="Z4mJSm-BUQDqYoO1iYdG-107">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-105" value="Изучены детали заявки" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-521" y="999" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" edge="1" parent="1" target="Z4mJSm-BUQDqYoO1iYdG-107">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-441" y="1120" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-106" value="Запущен скорринг клиента" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-800" y="1080" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-107" value="&lt;div style=&quot;&quot;&gt;&lt;font color=&quot;rgba(0, 0, 0, 0.85)&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve-breaks;&quot;&gt;Оценка скорринга&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A8E20C;strokeColor=#A8E20C;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-401" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-108" value="Сотрудник отдела кредитования" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FDF922;strokeColor=#FDF922;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-321" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-109" target="Z4mJSm-BUQDqYoO1iYdG-110">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-109" value="Принято решение о кредит-нии" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-241" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-110" value="Если кредит одобрен" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E4AEFF;strokeColor=#E4AEFF;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="-121" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;" edge="1" parent="1" source="Z4mJSm-BUQDqYoO1iYdG-111" target="Z4mJSm-BUQDqYoO1iYdG-113">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-111" value="Заявка переведена в финальный статус" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-112" value="АБС" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#F2D5ED,#392F3F);strokeColor=#F2D5ED;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-113" value="Платеж зачислен на счёт клиента" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F5770B;strokeColor=#F5770B;fontFamily=Helvetica;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="159" y="1039" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-118" value="Карта текущего IT-ландшафта" style="text;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;spacing=0;fontStyle=1;fontSize=24;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1630" y="1238" width="450" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-119" value="" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fontSize=16;fontFamily=Helvetica;fillColor=none;rounded=1;swimlaneLine=0;shadow=0;strokeColor=none;strokeWidth=0;" vertex="1" parent="1">
+          <mxGeometry x="-1400" y="1480" width="1200" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-124" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-119">
+          <mxGeometry width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-126" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-124">
+          <mxGeometry width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-127" value="" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-124">
+          <mxGeometry x="200" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-133" value="ABS&lt;div&gt;SMS&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-124">
+          <mxGeometry x="400" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-136" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-124">
+          <mxGeometry x="600" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-139" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-124">
+          <mxGeometry x="800" width="240" height="80" as="geometry">
+            <mxRectangle width="240" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-142" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-124">
+          <mxGeometry x="1040" width="160" height="80" as="geometry">
+            <mxRectangle width="160" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-128" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-119">
+          <mxGeometry y="80" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-130" value="" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-128">
+          <mxGeometry width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-131" value="" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-128">
+          <mxGeometry x="200" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-134" value="ABS&lt;div&gt;SMS&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-128">
+          <mxGeometry x="400" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-137" value="ABS&lt;div&gt;Excel&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-128">
+          <mxGeometry x="600" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-140" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-128">
+          <mxGeometry x="800" width="240" height="80" as="geometry">
+            <mxRectangle width="240" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-143" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-128">
+          <mxGeometry x="1040" width="160" height="80" as="geometry">
+            <mxRectangle width="160" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-217" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-119">
+          <mxGeometry y="160" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-218" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-217">
+          <mxGeometry width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-219" value="" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-217">
+          <mxGeometry x="200" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-220" value="CC&lt;div&gt;ABS&lt;/div&gt;&lt;div&gt;SMS&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-217">
+          <mxGeometry x="400" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-221" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-217">
+          <mxGeometry x="600" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-222" value="ABS&lt;div&gt;CCon&lt;/div&gt;&lt;div&gt;SS&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-217">
+          <mxGeometry x="800" width="240" height="80" as="geometry">
+            <mxRectangle width="240" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-223" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-217">
+          <mxGeometry x="1040" width="160" height="80" as="geometry">
+            <mxRectangle width="160" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-210" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-119">
+          <mxGeometry y="240" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-211" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-210">
+          <mxGeometry width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-212" value="CC&lt;div&gt;ABS&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-210">
+          <mxGeometry x="200" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-213" value="CC&lt;div&gt;ABS&lt;/div&gt;&lt;div&gt;SMS&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-210">
+          <mxGeometry x="400" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-214" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-210">
+          <mxGeometry x="600" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-215" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-210">
+          <mxGeometry x="800" width="240" height="80" as="geometry">
+            <mxRectangle width="240" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-216" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-210">
+          <mxGeometry x="1040" width="160" height="80" as="geometry">
+            <mxRectangle width="160" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-203" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-119">
+          <mxGeometry y="320" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-204" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-203">
+          <mxGeometry width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-205" value="CCE&lt;div&gt;ABC&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-203">
+          <mxGeometry x="200" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-206" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-203">
+          <mxGeometry x="400" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-207" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-203">
+          <mxGeometry x="600" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-208" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-203">
+          <mxGeometry x="800" width="240" height="80" as="geometry">
+            <mxRectangle width="240" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-209" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-203">
+          <mxGeometry x="1040" width="160" height="80" as="geometry">
+            <mxRectangle width="160" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-196" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-119">
+          <mxGeometry y="400" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-197" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-196">
+          <mxGeometry width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-198" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-196">
+          <mxGeometry x="200" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-199" value="&lt;div&gt;SMS&lt;/div&gt;Telecom" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-196">
+          <mxGeometry x="400" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-200" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-196">
+          <mxGeometry x="600" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-201" value="ABS&lt;div&gt;CCon&lt;br&gt;SS&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-196">
+          <mxGeometry x="800" width="240" height="80" as="geometry">
+            <mxRectangle width="240" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-202" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-196">
+          <mxGeometry x="1040" width="160" height="80" as="geometry">
+            <mxRectangle width="160" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-189" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-119">
+          <mxGeometry y="480" width="1200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-190" value="IB&lt;div&gt;Site&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-189">
+          <mxGeometry width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-191" value="CC" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-189">
+          <mxGeometry x="200" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-192" value="IB&lt;div&gt;Site&lt;/div&gt;&lt;div&gt;ABS&lt;/div&gt;&lt;div&gt;SMS&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#4A90E2;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-189">
+          <mxGeometry x="400" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-193" value="ABS" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-189">
+          <mxGeometry x="600" width="200" height="80" as="geometry">
+            <mxRectangle width="200" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-194" value="&lt;div&gt;ABS&lt;/div&gt;CCon" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-189">
+          <mxGeometry x="800" width="240" height="80" as="geometry">
+            <mxRectangle width="240" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-195" value="IB&lt;div&gt;Site&lt;/div&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=#B3D9FF;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;fontFamily=Helvetica;strokeWidth=0;swimlaneLine=0;" vertex="1" parent="Z4mJSm-BUQDqYoO1iYdG-189">
+          <mxGeometry x="1040" width="160" height="80" as="geometry">
+            <mxRectangle width="160" height="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-150" value="&lt;span style=&quot;font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Продажи в сети отделений&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;align=center;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1400" y="1394" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-151" value="&lt;span style=&quot;font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Продажи через кол-центр&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;align=center;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1187" y="1394" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-152" value="&lt;span style=&quot;font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Digital-оповещения клиентов&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;align=center;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-984" y="1394" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-153" value="&lt;span style=&quot;font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Обслуживание депозитных процессов&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;align=center;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-791" y="1394" width="190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-154" value="&lt;span style=&quot;font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Обслуживание кредитных процессов&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;align=center;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-583" y="1394" width="190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-155" value="&lt;span style=&quot;font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Управление договорами&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;align=center;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-360" y="1394" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-157" value="&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(0.9902 0.004 106.47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Операции сети отделений (ФО)&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="1500" width="240" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-158" value="&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(0.9902 0.004 106.47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Операции по депозитам (БО)&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="1580" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-159" value="&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(0.9902 0.004 106.47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Операции по кредитам (БО)&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="1660" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-160" value="&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(0.9902 0.004 106.47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Кол‑центр банка&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="1740" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-161" value="&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(0.9902 0.004 106.47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Партнёрский кол‑центр&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="1820" width="190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-162" value="&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(0.9902 0.004 106.47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;IT‑отдел&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="1900" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-163" value="&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(0.9902 0.004 106.47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Команда цифровой&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(0.9902 0.004 106.47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;трансформации&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="1980" width="270" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-227" value="&lt;p class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0.5rem 0px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;/p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 14px; letter-spacing: 0.08px;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(74, 144, 226), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;Тёмно‑синий&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 14px; letter-spacing: 0.08px;&quot;&gt;: Владение/исполнение — основная ответственность за реализацию возможности через указанные системы&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 14px; letter-spacing: 0.08px;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(179, 217, 255), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;Светло‑синий&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 14px; letter-spacing: 0.08px;&quot;&gt;: Поддержка/участие — вспомогательная роль (интеграции, эксплуатация, подготовка контента/кампаний).&lt;/span&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-1640" y="2120" width="440" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-229" value="&lt;div&gt;&lt;ul style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; list-style-position: initial; list-style-image: initial; margin: 0px; padding: 0px; padding-inline-start: 1.625em; letter-spacing: 0.08px;&quot; class=&quot;marker:text-quiet list-disc&quot;&gt;&lt;li style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot; class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot;&gt;&lt;p style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot; class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;IB - Интернет‑банк&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot; class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot;&gt;&lt;p style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot; class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot;&gt;&lt;font style=&quot;letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 14px;&quot;&gt;Site - Веб‑сайт банка&amp;nbsp;&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;ul class=&quot;marker:text-quiet list-disc&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; list-style: disc; margin: 0px; padding: 0px; padding-inline-start: 1.625em; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;li class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot;&gt;&lt;p class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ABS - Автоматизированная банковская система&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot;&gt;&lt;p class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;CC&lt;/font&gt;&lt;span style=&quot;letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 14px;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 14px;&quot;&gt;-&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 14px;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Система кол‑центра&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot;&gt;&lt;p class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot;&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;CCE - Система партнёрского кол‑центра (внешняя)&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-1100" y="2120" width="440" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4mJSm-BUQDqYoO1iYdG-232" value="&lt;div&gt;&lt;ul style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; list-style-position: initial; list-style-image: initial; margin: 0px; padding: 0px; padding-inline-start: 1.625em; letter-spacing: 0.08px;&quot; class=&quot;marker:text-quiet list-disc&quot;&gt;&lt;li style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot; class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot;&gt;&lt;p style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot; class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;CCon&lt;span style=&quot;letter-spacing: 0.08px;&quot;&gt;&amp;nbsp;-&amp;nbsp;&lt;/span&gt;Кредитный конвейер&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot; class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot;&gt;&lt;p style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot; class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;SS&lt;/font&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;-&lt;/span&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Система скоринга&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;ul class=&quot;marker:text-quiet list-disc&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; list-style: disc; margin: 0px; padding: 0px; padding-inline-start: 1.625em; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.08px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;li class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot;&gt;&lt;p class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot;&gt;&lt;span style=&quot;font-size: 14px; letter-spacing: 0.08px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;SMS - СМС‑шлюз&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot;&gt;&lt;p class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Telecom&amp;nbsp; - Телеком‑оператор&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li class=&quot;py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;amp;&amp;gt;p]:pt-0 [&amp;amp;&amp;gt;p]:mb-2 [&amp;amp;&amp;gt;p]:my-0&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin-top: 0px; margin-bottom: 0px; padding-inline-start: 0.375em; padding-top: 0px; padding-bottom: 0px;&quot;&gt;&lt;p class=&quot;my-2 [&amp;amp;+p]:mt-4 [&amp;amp;_strong:has(+br)]:inline-block [&amp;amp;_strong:has(+br)]:pb-2&quot; style=&quot;box-sizing: border-box; border-width: 0px; border-style: solid; border-color: oklch(0.3039 0.04 213.68 / 0.16); scrollbar-color: initial; scrollbar-width: initial; --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: rgb(59 130 246 / .5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; margin: 0px 0px 0.5rem; padding-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Excel - Ежедневные выгрузки депозитных данных&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-560" y="2120" width="360" height="160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
